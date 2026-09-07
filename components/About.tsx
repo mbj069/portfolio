@@ -13,7 +13,7 @@ const About: React.FC = () => {
         <ScrollReveal delay={0.2}>
           <div className="glass-panel rounded-3xl p-10 md:p-14 text-left shadow-2xl">
             <p className="text-lg md:text-xl text-neutral-300 leading-relaxed font-light mb-8">
-              I am <strong className="text-white font-medium">Muhammad Bin Jamil</strong>, the Founder of Nexus-Tech Solutions. My journey is defined by a passion for creating digital infrastructure that drives business growth.
+              I am <strong className="text-white font-medium">Muhammad Bin Jamil</strong>, Co-Founder at Nexus-Tech Solutions. My journey is defined by a passion for creating digital infrastructure that drives business growth.
             </p>
             <p className="text-lg md:text-xl text-neutral-400 leading-relaxed font-light mb-10">
               With deep expertise in <span className="text-neutral-200">React, Node.js, and modern REST APIs</span>, I don't just write code; I engineer ecosystems. Whether it is a SaaS platform, a complex HRM system, or an MVP for a startup, my focus remains unyieldingly on performance, security, and scalability.
