@@ -25,7 +25,7 @@ const Hero: React.FC = () => {
         </div>
         
         <h1 className="text-5xl md:text-7xl font-semibold tracking-tight text-white leading-[1.1]">
-          Founder of <br />
+          Co-Founder at <br />
           <span className="gradient-text">Nexus-Tech Solutions.</span>
         </h1>
         
@@ -63,7 +63,7 @@ const Hero: React.FC = () => {
           
           <div className="absolute bottom-6 left-6 z-20">
             <p className="text-white font-medium tracking-tight text-lg">Muhammad Bin Jamil</p>
-            <p className="text-neutral-400 text-sm">Founder & Lead Engineer</p>
+            <p className="text-neutral-400 text-sm">Co-Founder & Lead Engineer</p>
           </div>
         </div>
         
