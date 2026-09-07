@@ -76,10 +76,10 @@ export const PROJECTS: Project[] = [
 ];
 
 export const CONTACT_INFO = {
-  email: 'solutions.nexus.pk@gmail.com',
-  whatsapp: '+923214696040',
-  whatsappLink: 'https://wa.me/923214696040',
+  email: 'thegreatboss069@gmail.com',
+  whatsapp: '+923228996933',
+  whatsappLink: 'https://wa.me/923228996933',
   github: 'https://github.com/mbj069',
-  linkedin: 'https://www.linkedin.com/in/the-great-boss?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
+  linkedin: 'https://www.linkedin.com/in/m-b-j?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
   twitter: 'https://twitter.com/thegreatboss069',
 };
